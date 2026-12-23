@@ -21,7 +21,7 @@
   <h2>2. Google 帳號與 Google Drive 備份（選用）</h2>
   <ul>
     <li>只有你在「匯出與備份」頁選擇連結 Google 帳號時，Ledger 才會向 Google 要求授權。</li>
-    <li>Ledger 只要求一個權限：<code>https://www.googleapis.com/auth/drive.appdata</code>，也就是你 Google Drive 裡 Ledger 專屬的隱藏資料夾。Ledger 無法看到、讀取或修改你 Drive 裡的其他檔案，也不要求你的姓名、email 或聯絡人。</li>
+    <li>Ledger 只要求一個權限：<code>https://www.googleapis.com/auth/drive.appdata</code>，也就是你 Google Drive 裡 Ledger 專屬的隱藏資料夾。Ledger 無法看到、讀取或修改你 Drive 裡的其他檔案，也不要求你的姓名或聯絡人。Ledger 會讀取你連結的帳號的 email，只顯示在「匯出與備份」頁，讓你知道備份到哪個帳號；不會儲存，也不會傳給任何人。</li>
     <li>用途只有備份與還原：把備份檔（內容同第 1 點的記帳資料）上傳到這個資料夾、列出備份、下載備份來還原，以及刪除超過保留份數的舊備份。</li>
     <li>備份檔直接在你的手機與你的 Google Drive 之間傳送，不經過開發者，開發者也無法讀取。</li>
     <li>Ledger 使用 Google API 取得的資料，遵守 <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API 服務使用者資料政策</a>，包括其中的「有限使用」規定：這些資料只用來提供上面的備份功能，不會轉給任何人，也不會用於廣告。</li>
@@ -64,7 +64,7 @@
     <h2>2. Google account and Google Drive backup (optional)</h2>
     <ul>
       <li>Ledger asks Google for authorization only when you choose to connect a Google account on the Export &amp; Backup page.</li>
-      <li>Ledger requests one scope only: <code>https://www.googleapis.com/auth/drive.appdata</code>, a hidden folder in your Google Drive reserved for Ledger. Ledger cannot see, read or change any other files in your Drive, and does not request your name, email address or contacts.</li>
+      <li>Ledger requests one scope only: <code>https://www.googleapis.com/auth/drive.appdata</code>, a hidden folder in your Google Drive reserved for Ledger. Ledger cannot see, read or change any other files in your Drive, and does not request your name or contacts. Ledger reads the email address of the account you connect and shows it only on the Export &amp; Backup page, so you know which account your backups go to; it is not stored or shared with anyone.</li>
       <li>It is used only for backup and restore: uploading backup files (containing the records in section 1) to that folder, listing them, downloading one to restore, and deleting old backups beyond the retention limit.</li>
       <li>Backups travel directly between your phone and your Google Drive. They never pass through the developer, and the developer cannot read them.</li>
       <li>Ledger's use of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. This data is used only to provide the backup feature above, is not transferred to anyone, and is not used for advertising.</li>
